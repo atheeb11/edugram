@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Environment & Secrets (NEVER commit .env!)
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+dist/
+*.tsbuildinfo
+
+# Backend SQLite database
+server/data/*.db
+server/data/*.db-wal
+server/data/*.db-shm
+
+# Android / Gradle build & local SDK path
+android/.gradle/
+android/local.properties
+android/app/build/
+android/build/
+android/capacitor-cordova-android-plugins/build/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
