@@ -14,11 +14,18 @@
 
 ---
 
-## Overview
+## Overview & Purpose
 
 **EduGram** is a full-stack academic social network, verified opportunity discovery hub, and AI-powered study companion built for students, lecturers, and universities worldwide.
 
-Students can showcase **proof-of-skills portfolios**, discover **verified scholarships, fellowships, and hackathons**, collaborate across language barriers with **real-time AI translation**, and prepare for exams with an **adaptive AI study assistant**—available on both **Web** and **Android (Capacitor)**.
+### Purpose — Why EduGram?
+Talented students—especially across developing and underrepresented regions—often miss life-changing international scholarships, research internships, and hackathons due to:
+- **Fragmented & unverified information** scattered across dozens of websites and social media groups
+- **Language barriers** when communicating with international professors and research labs
+- **Lack of structured proof-of-skills portfolios** that clearly connect hands-on projects to admissions criteria
+- **Limited personalized guidance** for tailoring Statements of Purpose, CVs, and study plans
+
+**EduGram's purpose** is to unify verified global opportunities, academic networking, multilingual collaboration, and **Google Gemini AI** mentoring into a single mobile-first platform—available on both **Web** and **Android (Capacitor)**—so every learner can connect globally, learn together, and grow beyond borders.
 
 ---
 
@@ -38,14 +45,26 @@ EduGram integrates **5 distinct Google Gemini API capabilities** via the officia
 
 ---
 
-## Key Features
+## Main Features
 
-- **Role-Based Authentication & Onboarding:** Sign up or log in as a **Student**, **Lecturer**, **University / Institution**, or **Other**, with `.edu` / `.ac.*` academic verification badges and salted `scrypt` + HMAC-SHA256 token auth.
-- **Academic Home Feed & Stories:** Share projects, research notes, achievements, and announcements; like, bookmark, follow, comment, and generate image captions with Gemini Vision.
-- **Verified Opportunities Hub:** Filter scholarships, internships, hackathons, and fellowships by region, funding type, and study level, track application stages (`Saved → Preparing Docs → Applied → Interview`), and match with Gemini JSON + Embeddings.
-- **Multilingual Messaging:** Direct messages with lecturers, cohort group chats, pinned EduGram AI Assistant, one-tap translation, AI reply tone chips (`Concise`, `Polite`, `Formal`), and thread summaries.
-- **Courses & Certificates:** Track lesson completion, take interactive practice quizzes, unlock certificates, and generate level-tailored study aids.
-- **Proof-of-Skills Portfolio:** Manage verified skills, structured project entries (problem, contribution, tech stack, outcome), achievements, and certificates.
+- **1. Role-Based Authentication & Academic Verification**
+  - Sign up or log in as a **Student**, **Lecturer**, **University / Institution**, or **Other**.
+  - Automatic `.edu` / `.ac.*` academic email verification badges, salted `scrypt` password hashing, and HMAC-SHA256 Bearer token sessions.
+- **2. Academic Home Feed, Stories & Gemini Vision Composer**
+  - Share projects, research insights, achievements, and official university announcements across **For You**, **Following**, and **Global** feeds.
+  - Interact with likes, bookmarks, comments, campus stories, and **Gemini Vision Caption** to auto-describe uploaded project screenshots and suggest skills.
+- **3. Verified Opportunities Hub & Application Tracker**
+  - Discover verified scholarships, internships, hackathons, competitions, and fellowships (e.g., Erasmus Mundus, ETH Zürich ESOP, DAAD EPOS, Chevening, MEXT, CERN Openlab).
+  - Filter by category, region, funding type, and study level; track personal progress (`Saved → Preparing Docs → Applied → Interview`); and use **Gemini Natural-Language Matcher + Semantic Embeddings** to find best-fit programs.
+- **4. Multilingual Academic Messaging & AI Copilot**
+  - Direct-message professors, collaborate in cohort study groups, and chat with the pinned **EduGram AI Assistant**.
+  - One-tap **Translate with Gemini**, **AI Reply Tone Chips** (`Concise`, `Polite`, `Formal`), and instant **Thread Summarization**.
+- **5. Interactive Courses, Quizzes & AI Study Assistant**
+  - Follow structured university courses, track lesson completion, take interactive concept quizzes, and unlock completion certificates.
+  - Generate **Beginner / Intermediate / Advanced** explanations, study flashcards, and 7-day study plans with Gemini.
+- **6. Proof-of-Skills Portfolio & AI Career Assistant**
+  - Showcase verified skills, structured project cards (problem, contribution, tech stack, measurable outcome), achievements, and certificates.
+  - Use Gemini to polish academic bios, identify skill gaps, and tailor CVs for target scholarships.
 
 ---
 
